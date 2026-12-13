@@ -36,3 +36,4 @@ xcodebuild -project BattLab.xcodeproj -scheme BattLab \
 ## 许可
 
 GPL-3.0，见 [LICENSE](LICENSE)。
+
